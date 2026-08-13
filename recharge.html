@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instant Recharge - Mobile & DTH Payments</title>
+  <!-- Google Fonts & Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+            <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc', 400: '#818cf8',
+              500: '#6366f1', 600: '#4f46e5', 700: '#4338ca', 800: '#3730a3', 900: '#1e1b4b',
+            },
+            secondary: {
+              50: '#ecfeff', 100: '#cffaff', 200: '#a5f3fc', 300: '#67e8f9', 400: '#22d3ee',
+              500: '#06b6d4', 600: '#0891b2', 700: '#0e7490', 800: '#155e75', 900: '#164e63',
+            },
+            accent: {
+              50: '#fff1f2', 100: '#ffe4e6', 200: '#fecdd3', 300: '#fda4af', 400: '#fb7185',
+              500: '#f43f5e', 600: '#e11d48', 700: '#be123c', 800: '#9f1239', 900: '#881337',
+            }
+          },
+          fontFamily: {
+            sans: ['Outfit', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+</head>
+<body class="bg-gray-50 text-slate-900 dark:bg-[#090d16] dark:text-slate-100 min-h-screen flex flex-col justify-between transition-colors duration-300">
+
+  <!-- Minimal Header -->
+  <header class="w-full">
+    <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group" aria-label="NexRecharge Home">
+        <div class="brand-logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4.5" y="2" width="15" height="20" rx="3.5" stroke="currentColor" stroke-width="2.2" fill="rgba(255, 255, 255, 0.15)"/>
+            <path d="M12 17.8H12.01" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M9.2 6.2C10.8 4.9 13.2 4.9 14.8 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M7.5 7.8C10.3 5.2 13.7 5.2 16.5 7.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M6.5 9.8L12 15.5L17.5 9.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span class="text-2xl font-bold tracking-wide bg-gradient-to-r from-primary-500 to-secondary-500 bg-clip-text text-transparent">NexRecharge</span>
+      </a>
+      <div class="flex items-center gap-3">
+        <button class="dir-toggle-btn w-9 h-9 flex items-center justify-center text-[11px] border border-slate-300 dark:border-slate-700 rounded-full font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle Direction LTR/RTL">
+          <span class="dir-toggle-text">RTL</span>
+        </button>
+        <button class="theme-toggle-btn w-9 h-9 flex items-center justify-center rounded-full border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle Dark Mode">
+          <span class="theme-toggle-icon"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Recharge Layout -->
+  <main class="flex-grow py-8">
+    <div class="container mx-auto px-4 lg:px-8 grid lg:grid-cols-12 gap-8 items-start">
+      
+      <!-- Left Forms Column (7/12 cols) -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="glass-card p-6 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm">
+          <h2 class="text-xl font-bold mb-6">Instant Connection Recharge</h2>
+          <form id="recharge-form" class="space-y-4">
+            
+            <div class="grid md:grid-cols-2 gap-4">
+              <div>
+                <label for="rc-phone" class="block text-xs font-semibold text-slate-500 mb-2">Mobile Number or DTH ID</label>
+                <input type="text" id="rc-phone" required class="w-full bg-slate-50/50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 py-2.5 rounded-xl text-sm focus:ring-2 focus:ring-primary-500 focus:outline-none dark:text-white" placeholder="Enter 10 digit number or DTH ID">
+              </div>
+              <div>
+                <label for="rc-operator" class="block text-xs font-semibold text-slate-500 mb-2">Network Operator</label>
+                <select id="rc-operator" required onchange="operatorChanged()" class="w-full bg-slate-50/50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 py-2.5 rounded-xl text-sm focus:ring-2 focus:ring-primary-500 focus:outline-none text-slate-700 dark:text-white font-medium">
+                  <option value="jio">Reliance Jio</option>
+                  <option value="airtel">Bharti Airtel</option>
+                  <option value="vi">Vi Network</option>
+                  <option value="bsnl">BSNL Network</option>
+                  <option value="tataplay">Tata Play DTH</option>
+                  <option value="dishtv">Dish TV DTH</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-4">
+              <div>
+                <label for="rc-circle" class="block text-xs font-semibold text-slate-500 mb-2">Service Circle / Region</label>
+                <select id="rc-circle" required class="w-full bg-slate-50/50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 py-2.5 rounded-xl text-sm focus:ring-2 focus:ring-primary-500 focus:outline-none text-slate-700 dark:text-white font-medium">
+                  <option value="delhi">Delhi NCR</option>
+                  <option value="mumbai">Mumbai Circle</option>
+                  <option value="karnataka">Karnataka</option>
+                  <option value="up">Uttar Pradesh (West & East)</option>
+                  <option value="maharashtra">Maharashtra & Goa</option>
+                </select>
+              </div>
+              <div>
+                <label for="rc-amount" class="block text-xs font-semibold text-slate-500 mb-2">Recharge Amount (₹)</label>
+                <input type="number" id="rc-amount" required oninput="amountChanged()" class="w-full bg-slate-50/50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 py-2.5 rounded-xl text-sm focus:ring-2 focus:ring-primary-500 focus:outline-none dark:text-white font-bold" placeholder="E.g. 299">
+              </div>
+            </div>
+
+            <!-- Payment Summary Area -->
+            <div class="bg-slate-50 dark:bg-[#090d16]/50 p-4 rounded-2xl border border-slate-100 dark:border-slate-800 text-sm space-y-2 mt-4">
+              <h4 class="font-bold text-xs uppercase text-slate-400 tracking-wider mb-2">Billing Breakdown</h4>
+              <div class="flex justify-between text-slate-600 dark:text-slate-300">
+                <span>Plan Price</span>
+                <span>₹<span id="bill-price">0</span></span>
+              </div>
+              <div class="flex justify-between text-slate-600 dark:text-slate-300">
+                <span>Convenience Fee</span>
+                <span class="text-accent-500">₹0 (FREE)</span>
+              </div>
+              <div class="flex justify-between border-t border-slate-200 dark:border-slate-800 pt-2 font-bold text-base text-slate-800 dark:text-white">
+                <span>Net Payable</span>
+                <span>₹<span id="bill-payable">0</span></span>
+              </div>
+            </div>
+
+            <button type="submit" class="w-full bg-gradient-to-r from-primary-600 to-secondary-500 hover:from-primary-700 hover:to-secondary-600 text-white font-semibold py-3.5 rounded-xl shadow transition ripple-btn">Settle Payment</button>
+          </form>
+        </div>
+
+        <!-- Recent Recharges Panel -->
+        <div class="glass-card p-6 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm">
+          <h3 class="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4">Recent Recharges</h3>
+          <div id="recent-recharges-list" class="space-y-3">
+            <!-- Injected via local script -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Side Column: Image (MANDATORY RIGHT SIDE IMAGE) & Popular Packs (5/12 cols) -->
+      <div class="lg:col-span-5 space-y-6">
+        <div class="glass-card p-6 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm">
+          <h3 class="text-base font-bold mb-4 flex items-center justify-between">
+            <span>Recommended Packs</span>
+            <span id="selected-op-label" class="text-xs uppercase bg-primary-100 dark:bg-primary-950/40 text-primary-600 dark:text-primary-400 px-2.5 py-0.5 rounded-full font-bold">Jio</span>
+          </h3>
+          <div id="recharge-plans-container" class="space-y-3 max-h-[350px] overflow-y-auto pr-1">
+            <!-- Populated via Javascript -->
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="mt-auto border-t border-slate-200 dark:border-slate-800 text-center py-6 text-xs text-slate-500 dark:text-slate-400">
+    <p>&copy; 2026 NexRecharge. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Success Payment Modal Dialog -->
+  <div id="success-modal" class="fixed inset-0 bg-slate-900/50 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-800 p-8 rounded-3xl max-w-sm w-full text-center border border-slate-100 dark:border-slate-700 shadow-2xl">
+      <div class="w-16 h-16 bg-accent-100 dark:bg-accent-950/40 text-accent-500 rounded-full flex items-center justify-center mx-auto mb-6">
+        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+      </div>
+      <h3 class="text-xl font-bold mb-2">Recharge Successful!</h3>
+      <p class="text-sm text-slate-500 dark:text-slate-400 mb-6">Your transaction has processed successfully. An SMS confirmation details have been sent to your operator.</p>
+      <button onclick="closeSuccessModal()" class="w-full bg-primary-600 hover:bg-primary-700 text-white font-medium py-2.5 rounded-xl transition">Continue</button>
+    </div>
+  </div>
+
+  <div class="py-2"></div>
+
+  <!-- Scripts -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Check query parameters or local storage triggers
+      const prefillOp = localStorage.getItem("prefill_operator");
+      const prefillAmt = localStorage.getItem("prefill_amount");
+
+      if (prefillOp) {
+        document.getElementById("rc-operator").value = prefillOp;
+        localStorage.removeItem("prefill_operator");
+      }
+      if (prefillAmt) {
+        document.getElementById("rc-amount").value = prefillAmt;
+        localStorage.removeItem("prefill_amount");
+      }
+
+      operatorChanged();
+      amountChanged();
+      renderRecentRecharges();
+
+      // Hook form submit
+      const form = document.getElementById("recharge-form");
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        
+        // Verify input validations
+        const phoneInput = document.getElementById("rc-phone");
+        const amountInput = document.getElementById("rc-amount");
+        if (phoneInput.value.length < 8) {
+          alert("Please enter a valid Mobile Number or DTH Customer ID");
+          return;
+        }
+
+        // Save transaction to local storage recent log
+        const operator = document.getElementById("rc-operator").value;
+        const amount = amountInput.value;
+        const phone = phoneInput.value;
+        saveRechargeRecord(operator, amount, phone);
+
+        // Show successful payment modal
+        document.getElementById("success-modal").classList.remove("hidden");
+      });
+    });
+
+    function operatorChanged() {
+      const opSelect = document.getElementById("rc-operator");
+      const operator = opSelect.value;
+      
+      // Update label
+      document.getElementById("selected-op-label").textContent = operator.toUpperCase();
+
+      // Render plans filter
+      const container = document.getElementById("recharge-plans-container");
+      container.innerHTML = "";
+
+      const plans = RECHARGE_PLANS[operator] || [];
+      plans.forEach(plan => {
+        const item = document.createElement("div");
+        item.onclick = () => selectPlan(plan.price);
+        item.className = "p-3 bg-slate-50/50 dark:bg-[#090d16]/40 border border-slate-100 dark:border-slate-800 rounded-xl flex items-center justify-between hover:border-primary-500 transition cursor-pointer text-start";
+        item.innerHTML = `
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="text-sm font-bold">₹${plan.price}</span>
+              <span class="text-[10px] bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 font-semibold px-2 py-0.5 rounded-full">${plan.category}</span>
+            </div>
+            <p class="text-[11px] text-slate-500 mt-1">${plan.data} | Validity: ${plan.validity}</p>
+          </div>
+          <svg class="w-4 h-4 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        `;
+        container.appendChild(item);
+      });
+    }
+
+    function selectPlan(price) {
+      document.getElementById("rc-amount").value = price;
+      amountChanged();
+    }
+
+    function amountChanged() {
+      const val = document.getElementById("rc-amount").value || 0;
+      document.getElementById("bill-price").textContent = val;
+      document.getElementById("bill-payable").textContent = val;
+    }
+
+    function saveRechargeRecord(operator, amount, phone) {
+      const records = JSON.parse(localStorage.getItem("recharge_log")) || [];
+      const newRecord = {
+        id: Date.now(),
+        op: operator,
+        amt: amount,
+        ph: phone.replace(/.(?=.{4})/g, "*"), // Mask number
+        date: new Date().toLocaleDateString('en-US', { day: 'numeric', month: 'short' }),
+        status: "Success"
+      };
+
+      records.unshift(newRecord);
+      // Keep only last 3
+      if (records.length > 3) records.pop();
+
+      localStorage.setItem("recharge_log", JSON.stringify(records));
+      renderRecentRecharges();
+    }
+
+    function renderRecentRecharges() {
+      const container = document.getElementById("recent-recharges-list");
+      container.innerHTML = "";
+
+      const records = JSON.parse(localStorage.getItem("recharge_log")) || [];
+
+      if (records.length === 0) {
+        container.innerHTML = `
+          <p class="text-xs text-slate-400 italic text-center py-4">No recent recharge transactions found.</p>
+        `;
+        return;
+      }
+
+      records.forEach(item => {
+        const div = document.createElement("div");
+        div.className = "flex items-center justify-between p-3 bg-white dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700 text-xs";
+        div.innerHTML = `
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-full bg-accent-50 dark:bg-accent-950/30 text-accent-500 flex items-center justify-center font-bold">✓</div>
+            <div>
+              <p class="font-bold">${item.op.toUpperCase()} Plan (₹${item.amt})</p>
+              <p class="text-[10px] text-slate-400">${item.ph} | ${item.date}</p>
+            </div>
+          </div>
+          <span class="text-[10px] bg-accent-100 dark:bg-accent-950/40 text-accent-600 dark:text-accent-400 px-2.5 py-0.5 rounded-full font-bold">Success</span>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    function closeSuccessModal() {
+      document.getElementById("success-modal").classList.add("hidden");
+      document.getElementById("recharge-form").reset();
+      amountChanged();
+    }
+  </script>
+</body>
+</html>
+

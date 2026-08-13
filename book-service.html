@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Technical Service - NexRecharge</title>
+  <!-- Google Fonts & Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+            <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc', 400: '#818cf8',
+              500: '#6366f1', 600: '#4f46e5', 700: '#4338ca', 800: '#3730a3', 900: '#1e1b4b',
+            },
+            secondary: {
+              50: '#ecfeff', 100: '#cffaff', 200: '#a5f3fc', 300: '#67e8f9', 400: '#22d3ee',
+              500: '#06b6d4', 600: '#0891b2', 700: '#0e7490', 800: '#155e75', 900: '#164e63',
+            },
+            accent: {
+              50: '#fff1f2', 100: '#ffe4e6', 200: '#fecdd3', 300: '#fda4af', 400: '#fb7185',
+              500: '#f43f5e', 600: '#e11d48', 700: '#be123c', 800: '#9f1239', 900: '#881337',
+            }
+          },
+          fontFamily: {
+            sans: ['Outfit', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+</head>
+<body class="bg-gray-50 text-slate-900 dark:bg-[#090d16] dark:text-slate-100 min-h-screen flex flex-col justify-between transition-colors duration-300">
+
+  <!-- Minimal Header -->
+  <header class="w-full">
+    <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group" aria-label="NexRecharge Home">
+        <div class="brand-logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4.5" y="2" width="15" height="20" rx="3.5" stroke="currentColor" stroke-width="2.2" fill="rgba(255, 255, 255, 0.15)"/>
+            <path d="M12 17.8H12.01" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M9.2 6.2C10.8 4.9 13.2 4.9 14.8 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M7.5 7.8C10.3 5.2 13.7 5.2 16.5 7.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M6.5 9.8L12 15.5L17.5 9.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span class="text-2xl font-bold tracking-wide bg-gradient-to-r from-primary-500 to-secondary-500 bg-clip-text text-transparent">NexRecharge</span>
+      </a>
+      <div class="flex items-center gap-3">
+        <button class="dir-toggle-btn w-9 h-9 flex items-center justify-center text-[11px] border border-slate-300 dark:border-slate-700 rounded-full font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle Direction LTR/RTL">
+          <span class="dir-toggle-text">RTL</span>
+        </button>
+        <button class="theme-toggle-btn w-9 h-9 flex items-center justify-center rounded-full border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle Dark Mode">
+          <span class="theme-toggle-icon"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Service Booking Form Area -->
+  <main class="flex-grow flex items-center justify-center py-10 px-4">
+    <div class="w-full max-w-lg glass-card rounded-3xl p-8 border border-slate-100 dark:border-slate-800 shadow-md">
+      <div class="text-center mb-8">
+        <h2 class="text-2xl font-bold mb-2">Book Technical Support</h2>
+        <p class="text-xs text-slate-500">Schedule an engineer for dish alignment, PAN issues, or broadband setup.</p>
+      </div>
+
+      <form id="booking-form" class="space-y-4">
+        <div>
+          <label for="name" class="block text-xs font-semibold text-slate-500 mb-2">Full Name</label>
+          <input type="text" id="name" required class="w-full bg-slate-50/50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 py-2.5 rounded-xl text-sm focus:ring-2 focus:ring-primary-500 focus:outline-none dark:text-white" placeholder="Rahul Sharma">
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-4">
+          <div>
+            <label for="phone" class="block text-xs font-semibold text-slate-500 mb-2">Mobile Number</label>
+            <input type="tel" id="phone" required class="w-full bg-slate-50/50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 py-2.5 rounded-xl text-sm focus:ring-2 focus:ring-primary-500 focus:outline-none dark:text-white" placeholder="9999999999">
+          </div>
+          <div>
+            <label for="email" class="block text-xs font-semibold text-slate-500 mb-2">Email Address</label>
+            <input type="email" id="email" required class="w-full bg-slate-50/50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 py-2.5 rounded-xl text-sm focus:ring-2 focus:ring-primary-500 focus:outline-none dark:text-white" placeholder="rahul@example.com">
+          </div>
+        </div>
+
+        <div>
+          <label for="service-type" class="block text-xs font-semibold text-slate-500 mb-2">Service Required</label>
+          <select id="service-type" required class="w-full bg-slate-50/50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 py-2.5 rounded-xl text-sm focus:ring-2 focus:ring-primary-500 focus:outline-none text-slate-700 dark:text-white font-medium">
+            <option value="dth-align">DTH Satellite Dish Antenna Alignment</option>
+            <option value="dth-setup">DTH Set-top Box configuration</option>
+            <option value="mobile-pre">Prepaid Sim card porting queries</option>
+            <option value="pan-service">UTITSL PAN Card correction support</option>
+            <option value="aeps-integration">AEPS Retail biometric hardware install</option>
+          </select>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-4">
+          <div>
+            <label for="pref-date" class="block text-xs font-semibold text-slate-500 mb-2">Preferred Appointment Date</label>
+            <input type="date" id="pref-date" required class="w-full bg-slate-50/50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 py-2.5 rounded-xl text-sm focus:ring-2 focus:ring-primary-500 focus:outline-none text-slate-700 dark:text-white">
+          </div>
+          <div>
+            <label for="pref-time" class="block text-xs font-semibold text-slate-500 mb-2">Preferred Time Slot</label>
+            <select id="pref-time" required class="w-full bg-slate-50/50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 py-2.5 rounded-xl text-sm focus:ring-2 focus:ring-primary-500 focus:outline-none text-slate-700 dark:text-white font-medium">
+              <option value="morning">Morning (9:00 AM - 12:00 PM)</option>
+              <option value="afternoon">Afternoon (12:00 PM - 4:00 PM)</option>
+              <option value="evening">Evening (4:00 PM - 7:00 PM)</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="remarks" class="block text-xs font-semibold text-slate-500 mb-2">Remarks / Details of Issue</label>
+          <textarea id="remarks" rows="3" class="w-full bg-slate-50/50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 py-2.5 rounded-xl text-sm focus:ring-2 focus:ring-primary-500 focus:outline-none dark:text-white" placeholder="Describe the signal error code or service requirement..."></textarea>
+        </div>
+
+        <button type="submit" class="w-full bg-gradient-to-r from-primary-600 to-secondary-500 hover:from-primary-700 hover:to-secondary-600 text-white font-medium py-3 rounded-xl shadow transition ripple-btn">Submit Booking Request</button>
+      </form>
+    </div>
+  </main>
+
+  <div class="py-2"></div>
+
+  <!-- Scripts -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

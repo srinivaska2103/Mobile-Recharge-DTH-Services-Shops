@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services - Recharge, DTH, Bill Pay & Fintech Services</title>
+  <meta name="description" content="Explore NexRecharge's suite of digital services including prepaid/postpaid mobile recharge, DTH satellite TV plans, FASTag reloads, AEPS, and Domestic Money Transfer.">
+  <!-- Google Fonts & Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+            <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc', 400: '#818cf8',
+              500: '#6366f1', 600: '#4f46e5', 700: '#4338ca', 800: '#3730a3', 900: '#1e1b4b',
+            },
+            secondary: {
+              50: '#ecfeff', 100: '#cffaff', 200: '#a5f3fc', 300: '#67e8f9', 400: '#22d3ee',
+              500: '#06b6d4', 600: '#0891b2', 700: '#0e7490', 800: '#155e75', 900: '#164e63',
+            },
+            accent: {
+              50: '#fff1f2', 100: '#ffe4e6', 200: '#fecdd3', 300: '#fda4af', 400: '#fb7185',
+              500: '#f43f5e', 600: '#e11d48', 700: '#be123c', 800: '#9f1239', 900: '#881337',
+            }
+          },
+          fontFamily: {
+            sans: ['Outfit', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+</head>
+<body class="bg-gray-50 text-slate-900 dark:bg-[#090d16] dark:text-slate-100 transition-colors duration-300">
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-transparent">
+    <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group" aria-label="NexRecharge Home">
+        <div class="brand-logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4.5" y="2" width="15" height="20" rx="3.5" stroke="currentColor" stroke-width="2.2" fill="rgba(255, 255, 255, 0.15)"/>
+            <path d="M12 17.8H12.01" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M9.2 6.2C10.8 4.9 13.2 4.9 14.8 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M7.5 7.8C10.3 5.2 13.7 5.2 16.5 7.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M6.5 9.8L12 15.5L17.5 9.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span class="text-2xl font-bold tracking-wide bg-gradient-to-r from-primary-500 to-secondary-500 bg-clip-text text-transparent">NexRecharge</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-1.5 lg:gap-2.5 xl:gap-6" aria-label="Main Navigation">
+        <a href="index.html" class="text-slate-600 dark:text-slate-300 font-medium hover:text-primary-500 transition-colors text-xs lg:text-[13.5px] xl:text-base whitespace-nowrap">Home</a>
+        <a href="home2.html" class="text-slate-600 dark:text-slate-300 font-medium hover:text-primary-500 transition-colors text-xs lg:text-[13.5px] xl:text-base whitespace-nowrap">Home 2</a>
+        <a href="aboutus.html" class="text-slate-600 dark:text-slate-300 font-medium hover:text-primary-500 transition-colors text-xs lg:text-[13.5px] xl:text-base whitespace-nowrap">About Us</a>
+        <a href="services.html" class="text-slate-600 dark:text-slate-300 font-medium hover:text-primary-500 transition-colors text-xs lg:text-[13.5px] xl:text-base whitespace-nowrap">Services</a>
+        <a href="plans.html" class="text-slate-600 dark:text-slate-300 font-medium hover:text-primary-500 transition-colors text-xs lg:text-[13.5px] xl:text-base whitespace-nowrap">Plans</a>
+        <a href="gallery.html" class="text-slate-600 dark:text-slate-300 font-medium hover:text-primary-500 transition-colors text-xs lg:text-[13.5px] xl:text-base whitespace-nowrap">Gallery</a>
+        <a href="contact.html" class="text-slate-600 dark:text-slate-300 font-medium hover:text-primary-500 transition-colors text-xs lg:text-[13.5px] xl:text-base whitespace-nowrap">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-1.5 lg:gap-2 xl:gap-4 header-action-group">
+        <button class="dir-toggle-btn w-8 h-8 xl:w-9 xl:h-9 flex items-center justify-center text-[11px] border border-slate-300 dark:border-slate-700 rounded-full font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle Direction LTR/RTL">
+          <span class="dir-toggle-text">RTL</span>
+        </button>
+        <button class="theme-toggle-btn w-8 h-8 xl:w-9 xl:h-9 flex items-center justify-center rounded-full border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle Dark Mode">
+          <span class="theme-toggle-icon"></span>
+        </button>
+        <a href="login.html" class="border-2 border-secondary-500 text-secondary-600 hover:bg-secondary-500 hover:text-white dark:border-secondary-400 dark:text-secondary-400 dark:hover:bg-secondary-500 dark:hover:text-white font-medium text-xs xl:text-sm px-3.5 xl:px-6 py-1.5 xl:py-2 whitespace-nowrap rounded-full transition-all transform hover:-translate-y-0.5 header-cta-btn">Login</a>
+        <a href="recharge.html" class="bg-gradient-to-r from-primary-600 to-secondary-500 hover:from-primary-700 hover:to-secondary-600 text-white font-medium text-xs xl:text-sm px-4 xl:px-6 py-2 xl:py-2.5 whitespace-nowrap rounded-full shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 ripple-btn header-cta-btn">Recharge Now</a>
+      </div>
+
+      <div class="flex items-center gap-3 lg:hidden">
+        
+        <button id="mobile-menu-btn" class="p-2 text-slate-700 dark:text-slate-200" aria-label="Open Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Drawer -->
+  <div id="mobile-menu-backdrop" class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-50 hidden transition-opacity duration-300"></div>
+  <div id="mobile-menu" class="fixed top-0 right-0 w-80 max-w-xs h-full bg-white dark:bg-slate-800 shadow-2xl z-50 p-6 transform translate-x-full transition-transform duration-300 flex flex-col justify-between">
+    <div>
+      <div class="flex items-center justify-between pb-6 border-b border-slate-100 dark:border-slate-700">
+        <span class="text-lg font-bold tracking-wide bg-gradient-to-r from-primary-500 to-secondary-500 bg-clip-text text-transparent">NexRecharge</span>
+        <button id="mobile-menu-close" class="text-slate-700 dark:text-slate-200" aria-label="Close Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-4 mt-6">
+        <a href="index.html" class="text-slate-600 dark:text-slate-300 font-medium hover:text-primary-500">Home</a>
+        <a href="home2.html" class="text-slate-600 dark:text-slate-300 font-medium hover:text-primary-500">Home 2</a>
+        <a href="aboutus.html" class="text-slate-600 dark:text-slate-300 font-medium hover:text-primary-500">About Us</a>
+        <a href="services.html" class="text-primary-600 dark:text-primary-400 font-medium">Services</a>
+        <a href="plans.html" class="text-slate-600 dark:text-slate-300 font-medium hover:text-primary-500">Plans</a>
+        <a href="gallery.html" class="text-slate-600 dark:text-slate-300 font-medium hover:text-primary-500">Gallery</a>
+        <a href="contact.html" class="text-slate-600 dark:text-slate-300 font-medium hover:text-primary-500">Contact</a>
+      </nav>
+    </div>
+        <div class="pt-6 border-t border-slate-100 dark:border-slate-700 flex flex-col gap-3">
+      <div class="flex gap-3">
+        <button class="dir-toggle-btn flex-1 py-2 flex items-center justify-center gap-2 text-xs border border-slate-300 dark:border-slate-700 rounded-full font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <span>Dir:</span> <span class="dir-toggle-text">RTL</span>
+        </button>
+        <button class="theme-toggle-btn flex-1 py-2 flex items-center justify-center gap-2 text-xs border border-slate-300 dark:border-slate-700 rounded-full font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <span class="theme-toggle-icon"></span> Theme
+        </button>
+      </div>
+      <a href="login.html" class="w-full py-2.5 text-center border-2 border-secondary-500 text-secondary-600 hover:bg-secondary-500 hover:text-white dark:border-secondary-400 dark:text-secondary-400 dark:hover:bg-secondary-500 dark:hover:text-white rounded-full font-medium transition-colors">Login</a>
+      <a href="recharge.html" class="w-full py-2.5 text-center bg-gradient-to-r from-primary-600 to-secondary-500 hover:from-primary-700 hover:to-secondary-600 text-white rounded-full font-medium shadow-md transition-all">Recharge Now</a>
+    </div>
+  </div>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-gradient-to-b from-primary-50/50 to-transparent dark:from-slate-900 dark:to-transparent">
+    <div class="container mx-auto px-4 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+      <div class="reveal-slide-left">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1 mb-6 text-xs font-medium tracking-wide text-primary-600 dark:text-primary-400 bg-primary-50 dark:bg-indigo-950/40 border border-primary-100 dark:border-primary-900/50 rounded-full">
+          <span class="w-1.5 h-1.5 rounded-full bg-accent-500"></span> OUR DIGITAL ECOSYSTEM
+        </span>
+        <h1 class="text-4xl lg:text-5xl font-bold tracking-tight mb-6 leading-tight text-slate-900 dark:text-white">Digital & <span class="text-primary-600 dark:text-primary-400">Financial Services</span></h1>
+        <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 mb-8 max-w-xl leading-relaxed">A complete payment ecosystem featuring direct telecom recharges, utility bill settle options, and Aadhaar banking services.</p>
+        <div class="flex flex-wrap gap-4">
+          <a href="book-service.html" class="bg-primary-600 hover:bg-primary-700 text-white font-medium px-7 py-3 rounded-xl shadow-xs transition inline-flex items-center gap-2">Book Technical Service</a>
+          <a href="#services" class="bg-slate-100 hover:bg-slate-200 text-slate-800 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-200 font-medium px-7 py-3 rounded-xl transition border border-slate-200 dark:border-slate-700 inline-flex items-center gap-2">Explore Services</a>
+        </div>
+      </div>
+      <!-- Right: Image (MANDATORY RIGHT SIDE HERO IMAGE) -->
+      <div class="reveal-slide-right relative lg:h-[500px] flex items-center justify-center group">
+        <div class="absolute inset-0 bg-gradient-to-tr from-primary-400/20 to-secondary-400/20 rounded-[2rem] filter blur-3xl -z-10 transition duration-500 group-hover:bg-primary-500/30"></div>
+        <div class="relative w-full h-full max-h-[450px] rounded-[2rem] overflow-hidden shadow-2xl border border-white/10 dark:border-white/5">
+          <img class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700" src="assets/servicehero" alt="Service Hero" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent"></div>
+          <div class="absolute bottom-6 left-8 right-8 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+            <span class="inline-block px-4 py-1.5 bg-primary-600 text-white text-[11px] font-bold rounded-full mb-3 tracking-wider shadow-md">MAIN SHOP</span>
+            <h3 class="text-3xl font-bold text-white tracking-tight">NexRecharge Services</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MAIN SERVICES LIST ==================== -->
+  <section class="py-20 bg-white dark:bg-[#090d16]/50">
+    <div class="container mx-auto px-4 lg:px-8">
+      <div class="text-center max-w-xl mx-auto mb-16">
+        <h2 class="text-3xl lg:text-4xl font-semibold tracking-tight mb-4 text-slate-900 dark:text-white">Our Services</h2>
+        <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-xl mx-auto leading-relaxed">Direct connection to national networks for instant utility and cellular topups.</p>
+      </div>
+
+      <!-- Services Grid (cards of equal height and width) -->
+                              <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- 1. Mobile Recharge -->
+        <a href="recharge.html" class="relative rounded-3xl overflow-hidden shadow-lg group hover:shadow-2xl transition duration-500 h-[380px] cursor-pointer block">
+          <img src="assets/service1" alt="Mobile Recharge" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent"></div>
+          <div class="absolute bottom-6 left-6 right-6">
+            <span class="inline-block px-4 py-1.5 bg-primary-600 text-white text-[11px] font-bold rounded-full mb-3 tracking-wider shadow-md">RECHARGE</span>
+            <h3 class="text-2xl font-bold text-white tracking-tight">Mobile Recharge</h3>
+            <div class="mt-4 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+              <span class="inline-flex items-center gap-2 px-5 py-2 bg-white/20 backdrop-blur-md border border-white/30 text-white text-sm font-semibold rounded-full hover:bg-white/30 transition-colors">
+                Select Service <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+        
+        <!-- 2. DTH Recharge -->
+        <a href="recharge.html" class="relative rounded-3xl overflow-hidden shadow-lg group hover:shadow-2xl transition duration-500 h-[380px] cursor-pointer block">
+          <img src="assets/service2" alt="DTH Recharge" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent"></div>
+          <div class="absolute bottom-6 left-6 right-6">
+            <span class="inline-block px-4 py-1.5 bg-primary-600 text-white text-[11px] font-bold rounded-full mb-3 tracking-wider shadow-md">TV & DTH</span>
+            <h3 class="text-2xl font-bold text-white tracking-tight">DTH Recharge</h3>
+            <div class="mt-4 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+              <span class="inline-flex items-center gap-2 px-5 py-2 bg-white/20 backdrop-blur-md border border-white/30 text-white text-sm font-semibold rounded-full hover:bg-white/30 transition-colors">
+                Select Service <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+        
+        <!-- 3. Bill Payments -->
+        <a href="recharge.html" class="relative rounded-3xl overflow-hidden shadow-lg group hover:shadow-2xl transition duration-500 h-[380px] cursor-pointer block">
+          <img src="assets/service3" alt="Bill Payments" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent"></div>
+          <div class="absolute bottom-6 left-6 right-6">
+            <span class="inline-block px-4 py-1.5 bg-primary-600 text-white text-[11px] font-bold rounded-full mb-3 tracking-wider shadow-md">UTILITIES</span>
+            <h3 class="text-2xl font-bold text-white tracking-tight">Bill Payments</h3>
+            <div class="mt-4 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+              <span class="inline-flex items-center gap-2 px-5 py-2 bg-white/20 backdrop-blur-md border border-white/30 text-white text-sm font-semibold rounded-full hover:bg-white/30 transition-colors">
+                Select Service <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+        
+        <!-- 4. FASTag -->
+        <a href="recharge.html" class="relative rounded-3xl overflow-hidden shadow-lg group hover:shadow-2xl transition duration-500 h-[380px] cursor-pointer block">
+          <img src="assets/service4" alt="FASTag Recharge" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent"></div>
+          <div class="absolute bottom-6 left-6 right-6">
+            <span class="inline-block px-4 py-1.5 bg-primary-600 text-white text-[11px] font-bold rounded-full mb-3 tracking-wider shadow-md">TOLL PAYMENTS</span>
+            <h3 class="text-2xl font-bold text-white tracking-tight">FASTag Reload</h3>
+            <div class="mt-4 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+              <span class="inline-flex items-center gap-2 px-5 py-2 bg-white/20 backdrop-blur-md border border-white/30 text-white text-sm font-semibold rounded-full hover:bg-white/30 transition-colors">
+                Select Service <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+        
+        <!-- 5. AEPS Cashout -->
+        <a href="contact.html" class="relative rounded-3xl overflow-hidden shadow-lg group hover:shadow-2xl transition duration-500 h-[380px] cursor-pointer block">
+          <img src="assets/service5" alt="AEPS Banking" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1563013544-824ae1d704d3?auto=format&fit=crop&w=800&q=80'">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent"></div>
+          <div class="absolute bottom-6 left-6 right-6">
+            <span class="inline-block px-4 py-1.5 bg-primary-600 text-white text-[11px] font-bold rounded-full mb-3 tracking-wider shadow-md">BANKING</span>
+            <h3 class="text-2xl font-bold text-white tracking-tight">AEPS Cashout</h3>
+            <div class="mt-4 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+              <span class="inline-flex items-center gap-2 px-5 py-2 bg-white/20 backdrop-blur-md border border-white/30 text-white text-sm font-semibold rounded-full hover:bg-white/30 transition-colors">
+                Inquire Partner <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+        
+        <!-- 6. Money Transfer -->
+        <a href="contact.html" class="relative rounded-3xl overflow-hidden shadow-lg group hover:shadow-2xl transition duration-500 h-[380px] cursor-pointer block">
+          <img src="assets/service6" alt="Money Transfer" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent"></div>
+          <div class="absolute bottom-6 left-6 right-6">
+            <span class="inline-block px-4 py-1.5 bg-primary-600 text-white text-[11px] font-bold rounded-full mb-3 tracking-wider shadow-md">FINANCE</span>
+            <h3 class="text-2xl font-bold text-white tracking-tight">Money Transfer</h3>
+            <div class="mt-4 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+              <span class="inline-flex items-center gap-2 px-5 py-2 bg-white/20 backdrop-blur-md border border-white/30 text-white text-sm font-semibold rounded-full hover:bg-white/30 transition-colors">
+                Inquire Partner <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+      </div>    </div>
+    </div>
+  </section>
+
+  <!-- ==================== HOW IT WORKS ==================== -->
+  <section class="py-24 bg-slate-50 dark:bg-slate-900 relative overflow-hidden">
+    <!-- Background Decor -->
+    <div class="absolute inset-0 opacity-20 pointer-events-none">
+      <div class="absolute -top-40 -right-40 w-96 h-96 bg-primary-600 rounded-full blur-3xl opacity-20 dark:opacity-40"></div>
+      <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-primary-100/80 to-transparent dark:from-primary-950/80"></div>
+    </div>
+    
+    <div class="container mx-auto px-4 lg:px-8 relative z-10">
+      <div class="text-center max-w-2xl mx-auto mb-20 reveal-fade">
+        <span class="inline-block px-4 py-1.5 mb-4 text-xs font-bold tracking-wider text-primary-600 dark:text-primary-300 bg-primary-100 dark:bg-primary-900/50 border border-primary-200 dark:border-primary-700/50 rounded-full">SIMPLE PROCESS</span>
+        <h2 class="text-3xl md:text-4xl font-semibold tracking-tight mb-6 text-slate-900 dark:text-white">How It Works</h2>
+        <p class="text-slate-600 dark:text-slate-300 text-lg">Start using our digital services in four simple steps with zero hassle.</p>
+      </div>
+      
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12 relative">
+        <!-- Connecting Line for Desktop -->
+        <div class="hidden lg:block absolute top-12 left-24 right-24 h-[2px] bg-gradient-to-r from-primary-500/0 via-primary-500/30 to-primary-500/0 z-0"></div>
+        
+        <!-- Step 1 -->
+        <div class="relative z-10 flex flex-col items-center text-center group cursor-pointer">
+          <div class="w-24 h-24 rounded-3xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/50 flex items-center justify-center mb-6 text-primary-600 dark:text-primary-400 group-hover:bg-primary-600 group-hover:-translate-y-2 group-hover:rotate-6 group-hover:text-white transition-all duration-300 shadow-sm hover:shadow-xl hover:shadow-primary-500/20">
+            <svg class="w-10 h-10 transform group-hover:scale-110 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-300 transition-colors">1. Create Account</h3>
+          <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Register as a partner or user with basic KYC details to get started instantly.</p>
+        </div>
+        
+        <!-- Step 2 -->
+        <div class="relative z-10 flex flex-col items-center text-center group cursor-pointer">
+          <div class="w-24 h-24 rounded-3xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/50 flex items-center justify-center mb-6 text-primary-600 dark:text-primary-400 group-hover:bg-primary-600 group-hover:-translate-y-2 group-hover:-rotate-6 group-hover:text-white transition-all duration-300 shadow-sm hover:shadow-xl hover:shadow-primary-500/20">
+            <svg class="w-10 h-10 transform group-hover:scale-110 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-300 transition-colors">2. Choose Service</h3>
+          <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Select from over 50+ digital financial modules and payment aggregators.</p>
+        </div>
+        
+        <!-- Step 3 -->
+        <div class="relative z-10 flex flex-col items-center text-center group cursor-pointer">
+          <div class="w-24 h-24 rounded-3xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/50 flex items-center justify-center mb-6 text-primary-600 dark:text-primary-400 group-hover:bg-primary-600 group-hover:-translate-y-2 group-hover:rotate-6 group-hover:text-white transition-all duration-300 shadow-sm hover:shadow-xl hover:shadow-primary-500/20">
+            <svg class="w-10 h-10 transform group-hover:scale-110 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-300 transition-colors">3. Make Payment</h3>
+          <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Top up wallets securely using UPI, Netbanking, or Debit & Credit Cards.</p>
+        </div>
+        
+        <!-- Step 4 -->
+        <div class="relative z-10 flex flex-col items-center text-center group cursor-pointer">
+          <div class="w-24 h-24 rounded-3xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/50 flex items-center justify-center mb-6 text-primary-600 dark:text-primary-400 group-hover:bg-primary-600 group-hover:-translate-y-2 group-hover:-rotate-6 group-hover:text-white transition-all duration-300 shadow-sm hover:shadow-xl hover:shadow-primary-500/20">
+            <svg class="w-10 h-10 transform group-hover:scale-110 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-300 transition-colors">4. Instant and Setup</h3>
+          <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Transactions process in seconds and  with real-time receipts and settlements.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BENEFITS SECTION ==================== -->
+  <section class="py-20 bg-gray-50 dark:bg-[#090d16]">
+    <div class="container mx-auto px-4 lg:px-8">
+      <div class="text-center max-w-xl mx-auto mb-16">
+        <h2 class="text-3xl lg:text-4xl font-semibold tracking-tight mb-4 text-slate-900 dark:text-white">Fintech Core Benefits</h2>
+        <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-xl mx-auto leading-relaxed">Engineered for ultra-fast transactions, zero downtime, and instant settlement.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div class="group relative overflow-hidden p-8 bg-white dark:bg-slate-800 rounded-[2rem] border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-2xl hover:-translate-y-2 hover:border-primary-500/30 transition-all duration-500 cursor-pointer text-center flex flex-col justify-center min-h-[220px]">
+          <div class="absolute inset-0 bg-gradient-to-br from-primary-500/5 via-transparent to-secondary-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0"></div>
+          <div class="absolute -inset-px rounded-[2rem] border-2 border-transparent group-hover:border-primary-500/20 z-0 transition-colors duration-500"></div>
+          <div class="relative z-10">
+            <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-primary-50 dark:bg-primary-900/20 flex items-center justify-center text-primary-500 group-hover:scale-110 group-hover:bg-primary-500 group-hover:text-white transition-all duration-300">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h4 class="font-bold text-xl mb-3 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">Transaction and for Success</h4>
+            <p class="text-sm text-slate-500 dark:text-slate-400 group-hover:text-slate-700 dark:group-hover:text-slate-300 transition-colors leading-relaxed">Dual routing paths prevent payments getting stuck  operator.</p>
+          </div>
+        </div>
+        
+        <div class="group relative overflow-hidden p-8 bg-white dark:bg-slate-800 rounded-[2rem] border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-2xl hover:-translate-y-2 hover:border-primary-500/30 transition-all duration-500 cursor-pointer text-center flex flex-col justify-center min-h-[220px]">
+          <div class="absolute inset-0 bg-gradient-to-br from-primary-500/5 via-transparent to-secondary-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0"></div>
+          <div class="absolute -inset-px rounded-[2rem] border-2 border-transparent group-hover:border-primary-500/20 z-0 transition-colors duration-500"></div>
+          <div class="relative z-10">
+            <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-primary-50 dark:bg-primary-900/20 flex items-center justify-center text-primary-500 group-hover:scale-110 group-hover:bg-primary-500 group-hover:text-white transition-all duration-300">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h4 class="font-bold text-xl mb-3 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">Instant Commission Settlements</h4>
+            <p class="text-sm text-slate-500 dark:text-slate-400 group-hover:text-slate-700 dark:group-hover:text-slate-300 transition-colors leading-relaxed">Retailer commissions clear straight to and main wallets and  instantly.</p>
+          </div>
+        </div>
+        
+        <div class="group relative overflow-hidden p-8 bg-white dark:bg-slate-800 rounded-[2rem] border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-2xl hover:-translate-y-2 hover:border-primary-500/30 transition-all duration-500 cursor-pointer text-center flex flex-col justify-center min-h-[220px] sm:col-span-2 sm:max-w-sm sm:mx-auto sm:w-full lg:col-span-1 lg:max-w-none lg:mx-0">
+          <div class="absolute inset-0 bg-gradient-to-br from-primary-500/5 via-transparent to-secondary-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0"></div>
+          <div class="absolute -inset-px rounded-[2rem] border-2 border-transparent group-hover:border-primary-500/20 z-0 transition-colors duration-500"></div>
+          <div class="relative z-10">
+            <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-primary-50 dark:bg-primary-900/20 flex items-center justify-center text-primary-500 group-hover:scale-110 group-hover:bg-primary-500 group-hover:text-white transition-all duration-300">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+            </div>
+            <h4 class="font-bold text-xl mb-3 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">Dedicated Merchant Support</h4>
+            <p class="text-sm text-slate-500 dark:text-slate-400 group-hover:text-slate-700 dark:group-hover:text-slate-300 transition-colors leading-relaxed">Dedicated business representatives on call to handle high-value.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== SUPPORTED OPERATORS ==================== -->
+  <section class="py-16 bg-white dark:bg-[#090d16] border-t border-slate-100 dark:border-slate-800/50">
+    <div class="container mx-auto px-4 lg:px-8">
+      <div class="text-center mb-10 reveal-fade">
+        <h3 class="text-sm font-semibold tracking-widest text-slate-400 uppercase">Trusted by Major Operators & Billers</h3>
+      </div>
+      <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+        <!-- Placeholder text logos to represent partners -->
+        <span class="text-2xl font-bold font-sans text-slate-800 dark:text-slate-200 opacity-60 hover:opacity-100 hover:text-red-600 dark:hover:text-red-500 hover:scale-110 hover:-translate-y-1 transition-all duration-300 cursor-pointer drop-shadow-sm hover:drop-shadow-md">Airtel</span>
+        <span class="text-2xl font-bold font-sans text-slate-800 dark:text-slate-200 opacity-60 hover:opacity-100 hover:text-blue-600 dark:hover:text-blue-500 hover:scale-110 hover:-translate-y-1 transition-all duration-300 cursor-pointer drop-shadow-sm hover:drop-shadow-md">Jio</span>
+        <span class="text-2xl font-bold font-sans text-slate-800 dark:text-slate-200 opacity-60 hover:opacity-100 hover:text-red-600 dark:hover:text-red-500 hover:scale-110 hover:-translate-y-1 transition-all duration-300 cursor-pointer drop-shadow-sm hover:drop-shadow-md">Vodafone Idea</span>
+        <span class="text-2xl font-bold font-sans text-slate-800 dark:text-slate-200 opacity-60 hover:opacity-100 hover:text-orange-600 dark:hover:text-orange-500 hover:scale-110 hover:-translate-y-1 transition-all duration-300 cursor-pointer drop-shadow-sm hover:drop-shadow-md">DishTV</span>
+        <span class="text-2xl font-bold font-sans text-slate-800 dark:text-slate-200 opacity-60 hover:opacity-100 hover:text-purple-600 dark:hover:text-purple-500 hover:scale-110 hover:-translate-y-1 transition-all duration-300 cursor-pointer drop-shadow-sm hover:drop-shadow-md">Tata Sky</span>
+        <span class="text-2xl font-bold font-sans text-slate-800 dark:text-slate-200 opacity-60 hover:opacity-100 hover:text-blue-700 dark:hover:text-blue-400 hover:scale-110 hover:-translate-y-1 transition-all duration-300 cursor-pointer drop-shadow-sm hover:drop-shadow-md">BSNL</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="py-24 bg-slate-50 dark:bg-[#0b0f19] border-t border-slate-100 dark:border-slate-800/50 relative overflow-hidden">
+    <div class="container mx-auto px-4 lg:px-8">
+      <div class="text-center max-w-xl mx-auto mb-16">
+        <h2 class="text-3xl lg:text-4xl font-semibold tracking-tight mb-4 text-slate-900 dark:text-white">Partner Success Stories</h2>
+        <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-xl mx-auto leading-relaxed">See how retailers and distributors grow their business using our platform.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Testimonial 1 -->
+        <div class="glass-card p-8 rounded-[2rem] border border-slate-200 dark:border-slate-700/50 hover:-translate-y-2 transition-transform duration-300 bg-white dark:bg-slate-800 shadow-sm">
+          <div class="flex text-yellow-400 mb-4">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-slate-600 dark:text-slate-300 italic mb-6">"The API integration is flawless. My shop's daily transaction volume doubled simply because payments."</p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-primary-100 flex items-center justify-center text-primary-600 font-bold text-lg">RP</div>
+            <div>
+              <h4 class="font-bold text-slate-900 dark:text-white">Rahul Patel</h4>
+              <p class="text-sm text-slate-500">Retail Store Owner</p>
+            </div>
+          </div>
+        </div>
+        <!-- Testimonial 2 -->
+        <div class="glass-card p-8 rounded-[2rem] border border-slate-200 dark:border-slate-700/50 hover:-translate-y-2 transition-transform duration-300 bg-white dark:bg-slate-800 shadow-sm">
+          <div class="flex text-yellow-400 mb-4">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-slate-600 dark:text-slate-300 italic mb-6">"The instant commission settlement means my working capital is always free. Best service market."</p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-secondary-100 flex items-center justify-center text-secondary-600 font-bold text-lg">SJ</div>
+            <div>
+              <h4 class="font-bold text-slate-900 dark:text-white">Sunita Jain</h4>
+              <p class="text-sm text-slate-500">Distributor and Owner</p>
+            </div>
+          </div>
+        </div>
+        <!-- Testimonial 3 -->
+        <div class="glass-card p-8 rounded-[2rem] border border-slate-200 dark:border-slate-700/50 hover:-translate-y-2 transition-transform duration-300 bg-white dark:bg-slate-800 shadow-sm sm:col-span-2 sm:max-w-sm sm:mx-auto sm:w-full lg:col-span-1 lg:max-w-none lg:mx-0">
+          <div class="flex text-yellow-400 mb-4">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-slate-600 dark:text-slate-300 italic mb-6">"NexRecharge's support team is incredible. Any dispute is resolved quickly, ensuring my customers."</p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-accent-100 flex items-center justify-center text-accent-600 font-bold text-lg">VK</div>
+            <div>
+              <h4 class="font-bold text-slate-900 dark:text-white">Vikram</h4>
+              <p class="text-sm text-slate-500">Super Distributor</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICE FAQs ==================== -->
+  <section class="py-20 bg-white dark:bg-[#090d16] border-t border-slate-100 dark:border-slate-800/50">
+    <div class="container mx-auto px-4 lg:px-8 max-w-4xl">
+      <div class="text-center max-w-xl mx-auto mb-16">
+        <h2 class="text-3xl lg:text-4xl font-semibold tracking-tight mb-4 text-slate-900 dark:text-white">Frequently Asked Questions</h2>
+        <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-xl mx-auto leading-relaxed">Everything you need to know about our digital service offerings.</p>
+      </div>
+      <div class="space-y-4">
+        <!-- FAQ 1 -->
+        <div class="border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden group">
+          <input type="checkbox" id="faq1" class="peer hidden">
+          <label for="faq1" class="flex items-center justify-between p-6 bg-slate-50 dark:bg-slate-900/50 hover:bg-slate-100 dark:hover:bg-slate-800/80 cursor-pointer text-lg font-medium transition-colors">
+            <span>How fast are the transactions processed?</span>
+            <svg class="w-5 h-5 transform transition-transform peer-checked:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </label>
+          <div class="p-6 pt-0 bg-slate-50 dark:bg-slate-900/50 text-slate-600 dark:text-slate-400 hidden peer-checked:block border-t border-slate-200 dark:border-slate-800">
+            <p class="pt-4">Most mobile recharges, DTH top-ups, and utility bill payments are processed instantaneously within 2-3 seconds. In rare cases where operator servers are delayed, it may take up to 5 minutes.</p>
+          </div>
+        </div>
+        <!-- FAQ 2 -->
+        <div class="border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden group">
+          <input type="checkbox" id="faq2" class="peer hidden">
+          <label for="faq2" class="flex items-center justify-between p-6 bg-slate-50 dark:bg-slate-900/50 hover:bg-slate-100 dark:hover:bg-slate-800/80 cursor-pointer text-lg font-medium transition-colors">
+            <span>What happens if a recharge fails?</span>
+            <svg class="w-5 h-5 transform transition-transform peer-checked:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </label>
+          <div class="p-6 pt-0 bg-slate-50 dark:bg-slate-900/50 text-slate-600 dark:text-slate-400 hidden peer-checked:block border-t border-slate-200 dark:border-slate-800">
+            <p class="pt-4">In the event of a failure, our auto-refund system immediately reverses the transaction amount back to your wallet. No manual intervention is needed, ensuring zero loss of funds.</p>
+          </div>
+        </div>
+        <!-- FAQ 3 -->
+        <div class="border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden group">
+          <input type="checkbox" id="faq3" class="peer hidden">
+          <label for="faq3" class="flex items-center justify-between p-6 bg-slate-50 dark:bg-slate-900/50 hover:bg-slate-100 dark:hover:bg-slate-800/80 cursor-pointer text-lg font-medium transition-colors">
+            <span>Do you provide API access for integrations?</span>
+            <svg class="w-5 h-5 transform transition-transform peer-checked:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </label>
+          <div class="p-6 pt-0 bg-slate-50 dark:bg-slate-900/50 text-slate-600 dark:text-slate-400 hidden peer-checked:block border-t border-slate-200 dark:border-slate-800">
+            <p class="pt-4">Yes, we provide fully documented REST APIs for enterprise clients and B2B platforms looking to integrate our recharge and bill payment services directly into their own applications.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== CTA SECTION ==================== -->
+  <section class="py-24 relative overflow-hidden">
+    <!-- Background Decor -->
+    <div class="absolute inset-0 bg-gradient-to-br from-primary-900 via-slate-900 to-[#090d16] z-0"></div>
+    <div class="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMSI+PHBhdGggZD0iTTM2IDM0djIyaC0yVjM0aDJ6bTIwIDIwaC0yVjM0aDJ2MjB6TTI4IDU2SDJWNDBoMjZ2MTZ6TTI2IDQyaC00djRoNHYtNHptLTYtOGgydjIwaC0ydjIweiIvPjwvZz48L2c+PC9zvg==')] z-0"></div>
+    <div class="absolute top-0 right-0 w-96 h-96 bg-primary-500/20 rounded-full blur-3xl z-0 pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 w-96 h-96 bg-secondary-500/20 rounded-full blur-3xl z-0 pointer-events-none"></div>
+
+    <div class="container mx-auto px-4 lg:px-8 relative z-10 text-center max-w-4xl">
+      <div class="reveal-fade">
+        <span class="inline-block px-4 py-1.5 mb-6 text-xs font-bold tracking-wider text-primary-200 bg-primary-900/50 border border-primary-500/30 rounded-full uppercase shadow-sm">Start Your Journey</span>
+        <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6 leading-tight text-white">Ready to Transform Your Digital Payments?</h2>
+        <p class="text-slate-300 text-lg md:text-xl mb-10 leading-relaxed max-w-2xl mx-auto">Join thousands of retailers and businesses who have already upgraded their payment infrastructure with our high-speed, reliable API modules.</p>
+        <div class="flex flex-wrap justify-center items-center gap-4">
+          <a href="recharge.html" class="bg-white text-primary-900 hover:bg-slate-100 font-bold px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition transform hover:-translate-y-1">Get Started Today</a>
+          <a href="contact.html" class="bg-primary-600 border border-primary-500 hover:bg-primary-700 text-white font-bold px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition transform hover:-translate-y-1">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-slate-950 text-slate-400 pt-16 pb-8 border-t border-slate-900">
+    <div class="container mx-auto px-4 lg:px-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6 xl:gap-12 mb-12">
+      <!-- Col 1: Brand Info -->
+      <div>
+        <a href="index.html" class="flex items-center gap-3 mb-4 group" aria-label="NexRecharge Footer logo">
+          <div class="brand-logo-mark">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4.5" y="2" width="15" height="20" rx="3.5" stroke="currentColor" stroke-width="2.2" fill="rgba(255, 255, 255, 0.15)"/>
+              <path d="M12 17.8H12.01" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M9.2 6.2C10.8 4.9 13.2 4.9 14.8 6.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M7.5 7.8C10.3 5.2 13.7 5.2 16.5 7.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M6.5 9.8L12 15.5L17.5 9.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span class="text-2xl font-bold tracking-wide bg-gradient-to-r from-primary-500 to-secondary-500 bg-clip-text text-transparent">NexRecharge</span>
+        </a>
+        <p class="text-sm mb-6 leading-relaxed">India's leading premium gateway for direct cellular topups, DTH package plans, and instant utilities management.</p>
+        <div class="flex gap-4">
+          <a href="#" aria-label="Facebook" class="hover:text-white transition"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/></svg></a>
+          <a href="#" aria-label="X" class="hover:text-white transition"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" aria-label="Instagram" class="hover:text-white transition"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+          <a href="#" aria-label="LinkedIn" class="hover:text-white transition"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22.23 0H1.77C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.77 24h20.46c.978 0 1.77-.773 1.77-1.729V1.729C24 .774 23.208 0 22.23 0zM7.12 20.452H3.56V9h3.56v11.452zM5.34 7.434a2.064 2.064 0 110-4.128 2.064 2.064 0 010 4.128zm15.11 13.018h-3.55v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.36V9h3.41v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.605 0 4.267 2.37 4.267 5.455v6.286z"/></svg></a>
+        </div>
+      </div>
+
+      <!-- Col 2: Navigation Links -->
+      <div>
+        <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+          <li><a href="home2.html" class="hover:text-white transition">Home 2</a></li>
+          <li><a href="aboutus.html" class="hover:text-white transition">About Us</a></li>
+          <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+          <li><a href="plans.html" class="hover:text-white transition">Plans</a></li>
+          <li><a href="operators.html" class="hover:text-white transition">Operators</a></li>
+          </ul>
+      </div>
+
+      <!-- Col 3: Support Links -->
+      <div>
+        <h4 class="text-white font-semibold mb-4">Support & More</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="gallery.html" class="hover:text-white transition">Gallery</a></li>
+          <li><a href="contact.html" class="hover:text-white transition">Contact Us</a></li>
+          <li><a href="faq.html" class="hover:text-white transition">FAQ Hub</a></li>
+          <li><a href="recharge.html" class="hover:text-white transition">Instant Recharge</a></li>
+          <li><a href="404.html" class="hover:text-white transition">404 Error Page</a></li>
+          <li><a href="comingsoon.html" class="hover:text-white transition">Offers (Coming Soon)</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Contacts & Hours -->
+      <div>
+        <h4 class="text-white font-semibold mb-4">Office & Support</h4>
+
+        <p class="text-sm mb-2">Email: support@nexrecharge.com</p>
+        <p class="text-sm mb-4">Phone: +91 99999 99999</p>
+        <h5 class="text-xs font-semibold text-white uppercase tracking-wider mb-2 mt-4">Newsletter</h5>
+        <p class="text-xs mb-3 text-slate-400">Subscribe for the latest offers and updates.</p>
+        <form class="flex items-center">
+          <input type="email" placeholder="Your email" class="w-full bg-slate-900 border border-slate-700 text-sm text-white px-4 py-2 rounded-l-full focus:outline-none focus:border-primary-500 placeholder-slate-500" required>
+          <button type="submit" class="bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-r-full transition border border-primary-600 hover:border-primary-700" aria-label="Subscribe">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="container mx-auto px-4 lg:px-8 pt-8 border-t border-slate-900 text-center text-xs text-slate-600">
+      <p>&copy; 2026 NexRecharge. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
